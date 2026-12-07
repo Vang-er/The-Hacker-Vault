@@ -58,6 +58,15 @@
           Log out
         </a>
       </div>
+      <div>
+        <!--<img alt="setting" src="free-settings-icon-3110-thumb.png">-->
+        <select>
+          <option value="">settings</option>
+          <option>
+            How to use it?
+          </option>
+        </select>
+      </div>
     </nav>
     <div class="" id="homepage">
       <div
@@ -308,6 +317,9 @@
     const csrfToken = document.querySelector(
       "[name=csrfmiddlewaretoken]",
     ).value;
+    function setting(){
+
+    }
     function createCard(title, description) {
       const card = document.createElement("div");
 
