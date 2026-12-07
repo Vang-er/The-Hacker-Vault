@@ -60,9 +60,13 @@
       </div>
       <div>
         <!--<img alt="setting" src="free-settings-icon-3110-thumb.png">-->
-        <select>
+        <select
+        id="sdrop"
+        class="border-2 rounded-2xl p-2"
+        onclick="setting()">
+        
           <option value="">settings</option>
-          <option>
+          <option id="htui" value="htui">
             How to use it?
           </option>
         </select>
@@ -304,7 +308,12 @@
         </button>
       </div>
     </div>
-
+    <div id="howtouseit"
+    class="hidden">
+      <h1 
+      
+      >How to use it</h1>
+    </div>
   </body>
   <script>
     const catslect = document.getElementById("catslect");
@@ -313,12 +322,18 @@
     const swindow = document.getElementById("window");
     const backdrop = document.getElementById("backdrop");
     const searchfeald = document.getElementById("searchfeald");
-
+    const sdrop = document.getElementById("sdrop")
     const csrfToken = document.querySelector(
       "[name=csrfmiddlewaretoken]",
     ).value;
+    const homepage = document.getElementById("homepage")
+    const htuidiv = document.getElementById("howtouseit")
     function setting(){
-
+        
+        if (sdrop.value == "htui"){
+          howtouseit.classList.remove("hidden")
+          homepage.classList.add("hidden")
+        }
     }
     function createCard(title, description) {
       const card = document.createElement("div");
